@@ -1,9 +1,0 @@
-{
-  "outer_archive_bytes": 512957440,
-  "inner_model_entry": "CE491_Yol1_Sonuclar/run_20261127_121127_d5861f/CE491_Yol1_Egitilmis_Model.zip",
-  "model_bytes": 167717602,
-  "model_sha256": "d93e961480fa67ba9246a8ba170db4656e19c79eb916c617d3db2ee3c46313dc",
-  "identical_to_previous_model": true,
-  "expanded_package_files_compared": 39,
-  "expanded_package_mismatches": []
-}
