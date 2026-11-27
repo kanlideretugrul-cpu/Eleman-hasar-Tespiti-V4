@@ -1,0 +1,59 @@
+{
+  "application": "CE491 Streamlit Test",
+  "model_sha256": "d93e961480fa67ba9246a8ba170db4656e19c79eb916c617d3db2ee3c46313dc",
+  "model_size_bytes": 167717602,
+  "python": "3.12",
+  "dependencies": {
+    "streamlit": "1.67.0",
+    "torch": "2.14.1+cpu",
+    "torchvision": "0.29.1+cpu",
+    "numpy": "2.4.6",
+    "pandas": "2.2.3",
+    "scikit-learn": "1.6.1",
+    "scipy": "1.16.3",
+    "Pillow": "11.3.0",
+    "joblib": "1.6.0",
+    "openpyxl": "3.1.5",
+    "matplotlib": "3.10.0"
+  },
+  "automated_tests_passed": 16,
+  "pip_check": "passed",
+  "checks": [
+    "Actual uploaded model installed and loaded",
+    "Original predictor results preserved",
+    "Optional comma-decimal width and threshold boundaries",
+    "Same filename new photo and changed width do not show stale results",
+    "Two identical photos with distinct names both evaluated",
+    "Missing/corrupt photos reported separately",
+    "Existing dataset hashes excluded from default new-image accuracy",
+    "Archive report recalculated: 62 correct / 76 = 0.8157894736842105",
+    "Unique-image weighted accuracy matches archive",
+    "Streamlit AppTest navigation and upload/analysis/test-list flows; upload values supplied by test harness"
+  ],
+  "not_tested": [
+    "Live Streamlit Community Cloud deployment",
+    "Real browser upload transport/rendering: Chromium installation blocked and system binary missing",
+    "Generalisation accuracy on newly collected real structural photographs"
+  ],
+  "notes": [
+    "No retraining or changes to model weights",
+    "Width support is a separate prototype rule, not an input to this image-only model",
+    "Original model ZIP not included in source package"
+  ],
+  "latest_archive_verification": {
+    "outer_archive_bytes": 512957440,
+    "inner_model_entry": "CE491_Yol1_Sonuclar/run_20261127_121127_d5861f/CE491_Yol1_Egitilmis_Model.zip",
+    "model_bytes": 167717602,
+    "model_sha256": "d93e961480fa67ba9246a8ba170db4656e19c79eb916c617d3db2ee3c46313dc",
+    "identical_to_previous_model": true,
+    "expanded_package_files_compared": 39,
+    "expanded_package_mismatches": []
+  },
+  "latest_revision_checks": {
+    "all_python_files_compile": true,
+    "changes": "Only model-file selection help and comparison documentation; inference/evaluation unchanged",
+    "full_model_suite_rerun": false,
+    "previous_full_suite_passed": 16,
+    "inference_evaluation_dependencies_unchanged": true
+  }
+}
