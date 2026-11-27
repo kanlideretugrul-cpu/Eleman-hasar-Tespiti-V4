@@ -1,0 +1,63 @@
+{
+  "application": "CE491 Streamlit Test — small GitHub source package",
+  "model_sha256": "d93e961480fa67ba9246a8ba170db4656e19c79eb916c617d3db2ee3c46313dc",
+  "model_size_bytes": 167717602,
+  "trained_model_included_in_code_zip": false,
+  "model_source": "One-time GitHub Release upload + MODEL_URL, or original local ZIP; previous split installations remain supported",
+  "python": "3.12",
+  "dependencies": {
+    "streamlit": "1.67.0",
+    "torch": "2.14.1+cpu",
+    "torchvision": "0.29.1+cpu",
+    "numpy": "2.4.6",
+    "pandas": "2.2.3",
+    "scikit-learn": "1.6.1",
+    "scipy": "1.16.3",
+    "Pillow": "11.3.0",
+    "joblib": "1.6.0",
+    "openpyxl": "3.1.5",
+    "matplotlib": "3.10.0"
+  },
+  "automated_tests_passed": 26,
+  "automated_tests_failed": 0,
+  "automated_tests_skipped": 0,
+  "test_elapsed_seconds": 14.238,
+  "pip_check": "passed",
+  "checks": [
+    "Original trained model loaded and inference matches original predictor",
+    "Empty and comma-decimal optional width; thresholds and preservation of higher grades",
+    "Second and third photos and same filename with changed bytes; stale results cleared",
+    "Main horizontal operation selector and photo/width form; no model upload widget",
+    "New accuracy test and saved report navigation; reset keeps test records",
+    "Model setup missing: both forms still render with execution disabled",
+    "Real model streamed from a controlled local HTTP server and SHA-256 verified",
+    "Second model load uses cache without another HTTP request",
+    "Same-sized corrupted download rejected before deserialization",
+    "HTML, incorrect size, truncated download, timeout and HTTP 404 handled; temporary files removed",
+    "Invalid URL and GitHub page URL rejected before network access",
+    "Duplicate photos processed; missing/corrupt photos reported; seen training hashes identified",
+    "Saved model report independently recalculated: 62 / 76 = 0.8157894736842105"
+  ],
+  "not_tested": [
+    "Live upload into user GitHub repository or Release",
+    "Download from a user-created public GitHub Release URL (no live URL configured here)",
+    "Streamlit Community Cloud deployment",
+    "Real browser upload transport/pixel rendering; AppTest supplies upload values",
+    "Generalisation on newly collected structural photos"
+  ],
+  "notes": [
+    "Model weights, classifiers, preprocessing, and evaluation logic unchanged",
+    "Width remains a separate support rule, not learned input to this image-only model",
+    "Model hosted remotely must be configured by deployer; code alone does not contain weights",
+    "HTTP transfer used local server; production HTTPS opener was redirected only inside the test"
+  ],
+  "previous_model_archive_verification": {
+    "outer_archive_bytes": 512957440,
+    "inner_model_entry": "CE491_Yol1_Sonuclar/run_20261127_121127_d5861f/CE491_Yol1_Egitilmis_Model.zip",
+    "model_bytes": 167717602,
+    "model_sha256": "d93e961480fa67ba9246a8ba170db4656e19c79eb916c617d3db2ee3c46313dc",
+    "identical_to_previous_model": true,
+    "expanded_package_files_compared": 39,
+    "expanded_package_mismatches": []
+  }
+}

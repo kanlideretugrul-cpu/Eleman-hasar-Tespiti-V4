@@ -1,0 +1,13 @@
+CE491 — GITHUB YÜKLEME DÜZELTMESİ
+
+Bu küçük ZIP'te uygulama kodları var. Eğitilmiş model ayrı tutuluyor.
+
+1. BU KOD ZIP'İNİ ÇIKART. İçindeki app.py ve diğer dosyaları GitHub → Add file → Upload files ile yükle. GitHub ZIP'i kendi kendine açmaz.
+2. Elindeki CE491_Yol1_Egitilmis_Model.zip dosyasını (yaklaşık 168 MB) GitHub → Releases → Create/Draft a new release alanına ekle, Publish release ile yayınla. Model ZIP'ini açma.
+3. Release sayfasındaki Assets altından model dosyasının bağlantısını kopyala.
+4. Streamlit ayarlarında Secrets alanına MODEL_URL = "kopyaladığın bağlantı" yaz.
+5. Streamlit ana dosya: app.py. Python: 3.12.
+
+Kullanıcıların ayrıca model yüklemesi gerekmez. Ana ekranda fotoğraf + opsiyonel genişlik ve ayrı performans testi vardır.
+
+Tıklama sırasıyla ayrıntılı anlatım: KURULUM.md
